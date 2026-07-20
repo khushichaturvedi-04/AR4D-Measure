@@ -10,13 +10,13 @@ Built as a learning project in Swift, ARKit, SceneKit, and SwiftUI.
 
 | Feature | Apple Measure | AR4D Measure |
 |---|---|---|
-| Measures one distance at a time | ✅ | ✅ |
-| Width + Height + Depth in one session | ❌ | ✅ |
-| Volume calculation | ❌ | ✅ |
-| Timestamped 4D records | ❌ | ✅ |
-| Annotated image export | ❌ | ✅ |
-| Custom color themes | ❌ | ✅ |
-| Multi-sample accuracy averaging | ❌ | ✅ |
+| Measures one distance at a time | yes | yes |
+| Width + Height + Depth in one session | no | yes |
+| Volume calculation | no | yes |
+| Timestamped 4D records | no | yes |
+| Annotated image export | no | yes |
+| Custom color themes | no | yes |
+| Multi-sample accuracy averaging | no | yes |
 
 ---
 
